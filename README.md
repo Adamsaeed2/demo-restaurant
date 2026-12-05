@@ -1,11 +1,16 @@
-<div align="center">
+# مطعم نموذجي (Demo Restaurant) — Static Menu & WhatsApp Demo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A static, Arabic-first (RTL) restaurant menu and WhatsApp demo showcase built with React, Vite, and Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Editing the Menu
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Edit `menu.json` in the project root (or `dist/menu.json` after building) to update categories, menu items, prices, sizes, extras, and offers.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Commands
 
-</div>
+```bash
+npm install
+npm run dev      # Start Vite dev server on port 3000
+npm run lint     # Type-check with TypeScript
+npm run build    # Output static files into dist/
+```

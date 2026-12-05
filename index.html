@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>مطعم نموذجي | Demo Restaurant — نموذج قائمة وطلبات تفاعلي</title>
+    <meta
+      name="description"
+      content="نموذج تجريبي لموقع مطعم تفاعلي لعرض قائمة الطعام والفئات والعروض والطلب المباشر عبر واتساب."
+    />
+    <meta name="theme-color" content="#20201E" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="مطعم نموذجي" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:site_name" content="مطعم نموذجي | Demo Restaurant" />
+    <meta property="og:title" content="مطعم نموذجي | Demo Restaurant — نموذج قائمة وطلبات تفاعلي" />
+    <meta
+      property="og:description"
+      content="تصفح القائمة التجريبية وجرب تخصيص الأصناف وإرسال الطلب عبر واتساب."
+    />
+    <meta property="og:image" content="/src/assets/images/placeholder-hero.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="مطعم نموذجي | Demo Restaurant" />
+    <meta
+      name="twitter:description"
+      content="نموذج موقع مطعم تفاعلي لعرض المنيو والطلبات عبر واتساب."
+    />
+    <meta name="twitter:image" content="/src/assets/images/placeholder-hero.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;700;800&family=Cairo:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Restaurant Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "مطعم نموذجي | Demo Restaurant",
+        "servesCuisine": ["Restaurant", "Grills", "Fast Food"],
+        "priceRange": "$$",
+        "acceptsReservations": false,
+        "currenciesAccepted": "EGP",
+        "paymentAccepted": "Cash"
+      }
+    </script>
+  </head>
+  <body class="bg-[#F6F0E5] text-[#20201E] antialiased selection:bg-[#D5A451]/30 selection:text-[#20201E]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

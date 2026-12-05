@@ -1,0 +1,273 @@
+{
+  "categories": [
+    {
+      "id": "cat-mains",
+      "slug": "main-dishes",
+      "nameAr": "الأطباق الرئيسية",
+      "nameEn": "Main Dishes",
+      "descriptionAr": "تشكيلة أطباق رئيسية متكاملة مع الأرز أو البطاطس والصوصات",
+      "descriptionEn": "Signature main courses served with sides and house sauces",
+      "order": 1,
+      "enabled": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-1.svg"
+    },
+    {
+      "id": "cat-sandwiches",
+      "slug": "sandwiches",
+      "nameAr": "السندوتشات واللفائف",
+      "nameEn": "Sandwiches & Wraps",
+      "descriptionAr": "سندوتشات ولفائف محضرة طازجاً بخيارات أحجام وإضافات متنوعة",
+      "descriptionEn": "Freshly prepared sandwiches and wraps with customizable sizes and add-ons",
+      "order": 2,
+      "enabled": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-2.svg"
+    },
+    {
+      "id": "cat-sides",
+      "slug": "sides-drinks",
+      "nameAr": "المقبلات والمشروبات",
+      "nameEn": "Sides & Beverages",
+      "descriptionAr": "مقبلات خفيفة وبطاطس مقرمشة ومشروبات باردة",
+      "descriptionEn": "Light starters, crispy sides, and refreshing cold beverages",
+      "order": 3,
+      "enabled": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-3.svg"
+    }
+  ],
+  "products": [
+    {
+      "id": "demo-item-1",
+      "categoryId": "cat-mains",
+      "nameAr": "طبق مشويات مشكل",
+      "nameEn": "Mixed Grill Platter",
+      "descriptionAr": "تشكيلة مشويات متبلة تقدم مع الأرز المبهر والخضار المشوي والصوص الخاص.",
+      "descriptionEn": "Assorted seasoned grill skewers served with spiced rice, grilled vegetables, and house sauce.",
+      "price": 185,
+      "priceApproved": true,
+      "available": true,
+      "featured": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-1.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 },
+        { "id": "extra-fries", "nameAr": "بطاطس جانبية", "nameEn": "Side Fries", "price": 25 },
+        { "id": "extra-spicy", "nameAr": "نكهة حارة", "nameEn": "Spicy Seasoning", "price": 0 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "فردي", "nameEn": "Single", "price": 185 },
+        { "id": "size-lg", "nameAr": "عائلي", "nameEn": "Family", "price": 320 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-onions", "nameAr": "بصل", "nameEn": "Onions" },
+        { "id": "rem-sauce", "nameAr": "صوص", "nameEn": "Sauce" }
+      ],
+      "createdAt": "2026-01-01T00:01:00.000Z"
+    },
+    {
+      "id": "demo-item-2",
+      "categoryId": "cat-mains",
+      "nameAr": "طبق دجاج مشوي بالأعشاب",
+      "nameEn": "Herb Grilled Chicken",
+      "descriptionAr": "صدور دجاج مشوية بتتبيلة الأعشاب والليمون مع بطاطس ودجز وسلطة طازجة.",
+      "descriptionEn": "Herb and lemon marinated grilled chicken breast with potato wedges and fresh salad.",
+      "price": 145,
+      "priceApproved": true,
+      "available": true,
+      "featured": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-1.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-cheese", "nameAr": "جبنة إضافية", "nameEn": "Extra Cheese", "price": 20 },
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 },
+        { "id": "extra-drink", "nameAr": "مشروب بارد", "nameEn": "Chilled Drink", "price": 20 }
+      ],
+      "sizes": [
+        { "id": "size-half", "nameAr": "وجبة عادية", "nameEn": "Regular", "price": 145 },
+        { "id": "size-full", "nameAr": "وجبة دبل", "nameEn": "Double", "price": 225 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-sauce", "nameAr": "صوص", "nameEn": "Sauce" },
+        { "id": "rem-onions", "nameAr": "بصل", "nameEn": "Onions" }
+      ],
+      "createdAt": "2026-01-01T00:02:00.000Z"
+    },
+    {
+      "id": "demo-item-3",
+      "categoryId": "cat-mains",
+      "nameAr": "باستا كريمية بالدجاج",
+      "nameEn": "Creamy Chicken Pasta",
+      "descriptionAr": "مكرونة بصوص الكريمة والجبن مع قطع الدجاج المشوي والفطر الطازج.",
+      "descriptionEn": "Penne pasta tossed in rich cream and cheese sauce with grilled chicken and mushrooms.",
+      "price": 130,
+      "priceApproved": true,
+      "available": true,
+      "featured": false,
+      "imageUrl": "/src/assets/images/placeholder-dish-1.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-cheese", "nameAr": "جبنة إضافية", "nameEn": "Extra Cheese", "price": 20 },
+        { "id": "extra-spicy", "nameAr": "نكهة حارة", "nameEn": "Spicy Seasoning", "price": 0 },
+        { "id": "extra-drink", "nameAr": "مشروب بارد", "nameEn": "Chilled Drink", "price": 20 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "وسط", "nameEn": "Medium", "price": 130 },
+        { "id": "size-lg", "nameAr": "كبير", "nameEn": "Large", "price": 170 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-onions", "nameAr": "بصل", "nameEn": "Onions" }
+      ],
+      "createdAt": "2026-01-01T00:03:00.000Z"
+    },
+    {
+      "id": "demo-item-4",
+      "categoryId": "cat-sandwiches",
+      "nameAr": "برجر لحم كلاسيك",
+      "nameEn": "Classic Beef Burger",
+      "descriptionAr": "شريحة لحم بقري مشوية مع جبنة شيدر وخس وطماطم وصوص الهاوس في خبز بريوش.",
+      "descriptionEn": "Grilled beef patty with cheddar cheese, lettuce, tomato, and house sauce in a brioche bun.",
+      "price": 110,
+      "priceApproved": true,
+      "available": true,
+      "featured": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-2.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-cheese", "nameAr": "جبنة إضافية", "nameEn": "Extra Cheese", "price": 20 },
+        { "id": "extra-fries", "nameAr": "بطاطس جانبية", "nameEn": "Side Fries", "price": 25 },
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 }
+      ],
+      "sizes": [
+        { "id": "size-single", "nameAr": "سنجل", "nameEn": "Single", "price": 110 },
+        { "id": "size-double", "nameAr": "دبل", "nameEn": "Double", "price": 155 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-onions", "nameAr": "بصل", "nameEn": "Onions" },
+        { "id": "rem-pickles", "nameAr": "مخلل", "nameEn": "Pickles" },
+        { "id": "rem-sauce", "nameAr": "صوص", "nameEn": "Sauce" }
+      ],
+      "createdAt": "2026-01-01T00:04:00.000Z"
+    },
+    {
+      "id": "demo-item-5",
+      "categoryId": "cat-sandwiches",
+      "nameAr": "راب دجاج مقرمش",
+      "nameEn": "Crispy Chicken Wrap",
+      "descriptionAr": "شرائح دجاج مقرمشة مع خس ومخلل وصوص رانش ملفوفة في خبز محمص.",
+      "descriptionEn": "Crispy chicken tenders with lettuce, pickles, and ranch dressing wrapped in toasted flatbread.",
+      "price": 90,
+      "priceApproved": true,
+      "available": true,
+      "featured": true,
+      "imageUrl": "/src/assets/images/placeholder-dish-2.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-cheese", "nameAr": "جبنة إضافية", "nameEn": "Extra Cheese", "price": 20 },
+        { "id": "extra-spicy", "nameAr": "نكهة حارة", "nameEn": "Spicy Seasoning", "price": 0 },
+        { "id": "extra-fries", "nameAr": "بطاطس جانبية", "nameEn": "Side Fries", "price": 25 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "وسط", "nameEn": "Medium", "price": 90 },
+        { "id": "size-lg", "nameAr": "كبير", "nameEn": "Large", "price": 120 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-pickles", "nameAr": "مخلل", "nameEn": "Pickles" },
+        { "id": "rem-sauce", "nameAr": "صوص", "nameEn": "Sauce" }
+      ],
+      "createdAt": "2026-01-01T00:05:00.000Z"
+    },
+    {
+      "id": "demo-item-6",
+      "categoryId": "cat-sandwiches",
+      "nameAr": "سندوتش دجاج متبل",
+      "nameEn": "Spiced Chicken Sandwich",
+      "descriptionAr": "قطع دجاج مشوية مع فلفل ألوان وبصل مكرمل وصوص خاص في خبز طازج.",
+      "descriptionEn": "Grilled spiced chicken strips with sautéed peppers, caramelized onions, and house sauce.",
+      "price": 95,
+      "priceApproved": true,
+      "available": true,
+      "featured": false,
+      "imageUrl": "/src/assets/images/placeholder-dish-2.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-cheese", "nameAr": "جبنة إضافية", "nameEn": "Extra Cheese", "price": 20 },
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 },
+        { "id": "extra-spicy", "nameAr": "نكهة حارة", "nameEn": "Spicy Seasoning", "price": 0 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "عادي", "nameEn": "Regular", "price": 95 },
+        { "id": "size-lg", "nameAr": "جامبو", "nameEn": "Jumbo", "price": 125 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-onions", "nameAr": "بصل", "nameEn": "Onions" },
+        { "id": "rem-pickles", "nameAr": "مخلل", "nameEn": "Pickles" }
+      ],
+      "createdAt": "2026-01-01T00:06:00.000Z"
+    },
+    {
+      "id": "demo-item-7",
+      "categoryId": "cat-sides",
+      "nameAr": "بطاطس مقرمشة بالجبنة",
+      "nameEn": "Cheesy Crispy Fries",
+      "descriptionAr": "بطاطس ذهبية مقرمشة مغطاة بصوص الجبنة الدافئ والتوابل.",
+      "descriptionEn": "Golden crispy fries drizzled with warm cheddar cheese sauce and herbs.",
+      "price": 55,
+      "priceApproved": true,
+      "available": true,
+      "featured": false,
+      "imageUrl": "/src/assets/images/placeholder-dish-3.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 },
+        { "id": "extra-spicy", "nameAr": "نكهة حارة", "nameEn": "Spicy Seasoning", "price": 0 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "وسط", "nameEn": "Medium", "price": 55 },
+        { "id": "size-lg", "nameAr": "كبير", "nameEn": "Large", "price": 75 }
+      ],
+      "removableIngredients": [
+        { "id": "rem-sauce", "nameAr": "صوص", "nameEn": "Sauce" }
+      ],
+      "createdAt": "2026-01-01T00:07:00.000Z"
+    },
+    {
+      "id": "demo-item-8",
+      "categoryId": "cat-sides",
+      "nameAr": "عصير ليمون بالنعناع طازج",
+      "nameEn": "Fresh Mint Lemonade",
+      "descriptionAr": "عصير ليمون مثلج محضر يومياً مع أوراق النعناع الطازجة.",
+      "descriptionEn": "Chilled freshly squeezed lemonade blended with crisp mint leaves.",
+      "price": 40,
+      "priceApproved": true,
+      "available": true,
+      "featured": false,
+      "imageUrl": "/src/assets/images/placeholder-dish-3.svg",
+      "imagePosition": "object-center",
+      "extras": [
+        { "id": "extra-sauce", "nameAr": "صوص خاص", "nameEn": "Signature Sauce", "price": 10 }
+      ],
+      "sizes": [
+        { "id": "size-med", "nameAr": "وسط", "nameEn": "Medium", "price": 40 },
+        { "id": "size-lg", "nameAr": "كبير", "nameEn": "Large", "price": 55 }
+      ],
+      "removableIngredients": [],
+      "createdAt": "2026-01-01T00:08:00.000Z"
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-demo-1",
+      "titleAr": "عرض وجبة الكومبو التجريبي",
+      "titleEn": "Demo Combo Meal Offer",
+      "descriptionAr": "عرض متكامل يضم برجر كلاسيك أو راب دجاج مع بطاطس مقرمشة ومشروب بارد بسعر موفر.",
+      "descriptionEn": "Complete value combo including a burger or chicken wrap with crispy fries and a chilled drink.",
+      "price": 165,
+      "offerType": "featured",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "active": true,
+      "imageUrl": "/src/assets/images/placeholder-offer.svg",
+      "itemsSummaryAr": "سندوتش رئيسي + بطاطس وسط + صوص خاص + مشروب بارد",
+      "itemsSummaryEn": "Main Sandwich + Medium Fries + House Sauce + Chilled Drink"
+    }
+  ]
+}
